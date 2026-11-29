@@ -75,7 +75,7 @@ h1, h2, p { margin-top: 0; }
     linear-gradient(150deg, #243a55, #08101e);
 }
 .glass img { width: 100%; height: auto; }
-.modes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.modes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
 .modes div { padding: 1.4rem; background: var(--panel); border: 1px solid var(--line); border-radius: 1rem; }
 .modes h2 { margin-bottom: .35rem; font-size: 1.2rem; }
 .modes p { margin-bottom: 0; color: var(--muted); }
