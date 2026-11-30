@@ -34,5 +34,17 @@
         "4A:75:06:9F:93:2C:F0:F3:0E:52:82:8A:DB:BC:59:E1:4B:8A:37:5E:B3:90:64:D5:06:03:7F:4A:13:60:4E:F6"
       ]
     }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.oggieunaltropost.insetti_sullo_schermo",
+      "sha256_cert_fingerprints": [
+        "4A:75:06:9F:93:2C:F0:F3:0E:52:82:8A:DB:BC:59:E1:4B:8A:37:5E:B3:90:64:D5:06:03:7F:4A:13:60:4E:F6"
+      ]
+    }
   }
 ]
