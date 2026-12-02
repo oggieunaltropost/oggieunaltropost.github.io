@@ -1,0 +1,82 @@
+:root {
+  color-scheme: light;
+  --paper: #fff7e8;
+  --ink: #3c2116;
+  --muted: #6f4d3b;
+  --red: #a72821;
+  --border: #ecd6bd;
+  font: 1rem/1.6 system-ui, sans-serif;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+a { color: var(--red); text-underline-offset: .18em; }
+a:focus-visible { outline: 3px solid var(--red); outline-offset: 4px; }
+.wrap { width: min(68rem, 100% - 2.5rem); margin-inline: auto; }
+:root[lang="en"] .localized[lang="it"],
+:root[lang="it"] .localized[lang="en"] { display: none; }
+
+.topbar {
+  min-height: 5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: .75rem;
+  border-bottom: 1px solid var(--border);
+}
+.publisher { font-weight: 750; color: var(--ink); text-decoration: none; }
+.languages { display: flex; gap: .4rem; }
+.languages a {
+  display: grid;
+  place-items: center;
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+  border-radius: .75rem;
+  text-decoration: none;
+  font-weight: 700;
+}
+.languages a[aria-current] { background: #ffe8b3; color: var(--ink); }
+
+.hero {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  align-items: center;
+  gap: clamp(2rem, 8vw, 8rem);
+  min-height: min(36rem, 68vh);
+  padding-block: 4rem;
+}
+h1 { margin: 0; font-size: clamp(2.6rem, 8vw, 6.6rem); line-height: 1.04; letter-spacing: -.05em; }
+.lead { font-size: clamp(1.2rem, 3vw, 1.75rem); line-height: 1.25; font-weight: 700; }
+.hero p:not(.lead) { max-width: 31rem; color: var(--muted); }
+.art {
+  display: block;
+  width: min(100%, 22rem);
+  height: auto;
+  justify-self: center;
+  filter: drop-shadow(0 1rem 1.6rem #68391b30);
+}
+.cta {
+  display: inline-block;
+  margin-top: .75rem;
+  padding: .8rem 1.2rem;
+  border-radius: .9rem;
+  background: var(--red);
+  color: white;
+  font-weight: 750;
+  text-decoration: none;
+}
+.footer { padding-block: 1.25rem 2rem; border-top: 1px solid var(--border); }
+.footer > div { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; }
+.policy { max-width: 46rem; padding-block: 3rem; }
+.policy h1 { margin-top: .75rem; font-size: clamp(2.2rem, 6vw, 4rem); }
+.policy h2 { margin-top: 2rem; line-height: 1.25; }
+.updated { color: var(--muted); }
+code { overflow-wrap: anywhere; }
+
+@media (max-width: 42rem) {
+  .hero { grid-template-columns: 1fr; min-height: auto; gap: 2rem; padding-block: 2.75rem; }
+  .art { width: min(70%, 15rem); }
+}
