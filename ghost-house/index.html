@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ghost House</title>
+  <meta name="description" content="Ghost House: a mixed reality ghost hunt for Meta Quest. Fire energy beams from your palms or use controllers and defend your home. / Caccia ai fantasmi in realtà mista per Meta Quest.">
+  <meta property="og:title" content="Ghost House">
+  <meta property="og:description" content="Your home. Their nightmare. A mixed reality ghost hunt for Meta Quest.">
+  <meta property="og:image" content="https://oggieunaltropost.github.io/ghost-house/assets/cover.jpg">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/icon-192.png">
+  <style>
+    :root { --bg: #07040d; --fg: #f1ecff; --muted: #b9adce; --green: #7dff5a; --purple: #9b5cff; --line: #2a1b45; }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; background: var(--bg); color: var(--fg);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+    body { background: radial-gradient(circle at 50% 0%, #2a1250, var(--bg) 62%) no-repeat; min-height: 100vh; }
+    main { max-width: 760px; margin: 0 auto; padding: 16px 16px 56px; }
+    .cover { display: block; width: min(1200px, calc(100vw - 32px)); max-width: none; margin-left: 50%; transform: translateX(-50%); height: auto; border-radius: 12px; border: 2px solid var(--purple); box-shadow: 0 0 28px rgba(155,92,255,0.45); }
+    h1 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+    h2 { margin: 30px 0 6px; font-weight: 800; font-size: 24px; color: var(--green); letter-spacing: 0.4px; text-shadow: 0 0 14px rgba(125,255,90,0.35); }
+    p { color: var(--muted); line-height: 1.6; margin: 8px 0; font-size: 16px; }
+    .lead { color: var(--fg); font-size: 19px; text-align: center; margin: 18px 0 4px; }
+    .tag { text-align: center; font-size: 14px; }
+    ul, ol { color: var(--muted); font-size: 16px; line-height: 1.6; padding-left: 22px; margin: 8px 0; }
+    li { margin: 4px 0; }
+    li b, p b { color: var(--fg); }
+    [hidden] { display: none !important; }
+    #langs { display: flex; gap: 10px; justify-content: flex-end; margin-bottom: 12px; }
+    #langs button { padding: 0; width: 50px; height: 34px; border-radius: 6px; border: 3px solid transparent; background: none; cursor: pointer; overflow: hidden; opacity: 0.5; }
+    #langs button.on { border-color: var(--green); opacity: 1; box-shadow: 0 0 10px rgba(125,255,90,0.6); }
+    #langs svg { display: block; width: 100%; height: 100%; }
+    .cta { display: flex; justify-content: center; margin: 18px 0 4px; }
+    .cta a { display: inline-block; padding: 12px 26px; border-radius: 999px; background: var(--green); color: #07140a; font-weight: 800; text-decoration: none; box-shadow: 0 0 18px rgba(125,255,90,0.45); }
+    .cta a:hover, .cta a:focus-visible { background: #a4ff8a; }
+    footer { margin-top: 36px; padding-top: 16px; border-top: 1px solid var(--line); text-align: center; }
+    footer p { font-size: 14px; }
+    a { color: var(--green); }
+  </style>
+</head>
+<body>
+  <main>
+    <div id="langs">
+      <button data-lang="en" title="English" aria-label="English"><svg viewBox="0 0 60 30"><clipPath id="uk"><path d="M30,15 h30 v15 z v15 h-30 z h-30 v-15 z v-15 h30 z"/></clipPath><path d="M0,0 v30 h60 v-30 z" fill="#012169"/><path d="M0,0 L60,30 M60,0 L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0 L60,30 M60,0 L0,30" clip-path="url(#uk)" stroke="#C8102E" stroke-width="4"/><path d="M30,0 v30 M0,15 h60" stroke="#fff" stroke-width="10"/><path d="M30,0 v30 M0,15 h60" stroke="#C8102E" stroke-width="6"/></svg></button>
+      <button data-lang="it" title="Italiano" aria-label="Italiano"><svg viewBox="0 0 3 2"><rect width="1" height="2" fill="#009246"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#ce2b37"/></svg></button>
+    </div>
+    <h1>Ghost House</h1>
+    <img class="cover" src="assets/hero.jpg" width="2000" height="600" alt="Ghost House">
+
+    <div class="lang-en">
+      <p class="lead"><b>Your home. Their nightmare.</b> A mixed reality ghost hunt for <b>Meta Quest</b>: the ghosts come out of your own walls, and you defend your space with energy beams.</p>
+      <p class="tag">Single player · English and Italian · plays offline · hands or controllers</p>
+      <div class="cta"><a href="https://www.meta.com/experiences/1520583874465340/">Ghost House on Meta Horizon Store</a></div>
+
+      <h2>How to play</h2>
+      <ol>
+        <li>Put the headset on in a room with a little free space around you. The game shows your real room through passthrough.</li>
+        <li>Open your hands and point your palms at the ghosts: <b>energy beams</b> shoot from them. With controllers, hold the trigger.</li>
+        <li>Keep the beam on a ghost until it is gone. Dodge bombs and projectiles, break shields and shoot the bonuses before they vanish.</li>
+        <li>Pick a mode from the menu by holding your open hand, or the trigger, on a button until it fills up.</li>
+      </ol>
+
+      <h2>Three game modes</h2>
+      <ul>
+        <li><b>Waves</b>: survive endless waves, with a new kind of ghost in each of the first ten. After every wave a giant boss hatches from a crumbling egg.</li>
+        <li><b>Infinity Nightmare</b>: nonstop action with infinite lives, infinite beams and one-hit kills. Chase your best kill count.</li>
+        <li><b>Boss Battle</b>: face the bosses you have unlocked, one after the other.</li>
+      </ul>
+      <p>Clear the first wave to unlock Infinity Nightmare and Boss Battle.</p>
+
+      <h2>Ten kinds of ghost</h2>
+      <p>Gorgo, Vexa, Micro, Togu, Mirror, Golden, Puk, Miga, Plesk and Bold: each has its own power, from fan shots and energy drain to bombs, shields and bouncing projectiles. Beat a boss to unlock its ghost, collect them all and let one <b>follow you around your home</b>.</p>
+
+      <h2>Trophies</h2>
+      <p>Earn <b>20 trophies</b>: every boss, waves, kill counts, Nightmare records and more. You can play offline: trophies are saved on the headset and synced to your Meta account when you are back online.</p>
+
+      <h2>What you need</h2>
+      <ul>
+        <li>A <b>Meta Quest 2</b>, <b>Quest Pro</b>, <b>Quest 3</b> or <b>Quest 3S</b> headset.</li>
+        <li>Your room set up in the headset (Space Setup): the game reads the room layout so that ghosts can come out of the walls and the ceiling.</li>
+        <li>Clear space around you: you play standing and your arms move a lot. Check your surroundings and keep away from furniture, people and pets.</li>
+        <li>No account of ours, no advertising and no in-app purchases.</li>
+      </ul>
+
+      <footer>
+        <p><a href="../ghost-house-privacy/?lang=en">Privacy policy</a> · <a href="mailto:oggieunaltrapp@gmail.com">oggieunaltrapp@gmail.com</a></p>
+      </footer>
+    </div>
+
+    <div class="lang-it" hidden>
+      <p class="lead"><b>La tua casa. Il loro incubo.</b> Una caccia ai fantasmi in realtà mista per <b>Meta Quest</b>: i fantasmi escono dalle pareti di casa tua e tu difendi il tuo spazio con raggi di energia.</p>
+      <p class="tag">Giocatore singolo · italiano e inglese · si gioca offline · mani o controller</p>
+      <div class="cta"><a href="https://www.meta.com/experiences/1520583874465340/">Ghost House su Meta Horizon Store</a></div>
+
+      <h2>Come si gioca</h2>
+      <ol>
+        <li>Indossa il visore in una stanza con un po' di spazio libero intorno. Il gioco ti mostra la stanza vera con il passthrough.</li>
+        <li>Apri le mani e punta i palmi verso i fantasmi: ne escono dei <b>raggi di energia</b>. Con i controller tieni premuto il grilletto.</li>
+        <li>Mantieni il raggio su un fantasma finché non scompare. Schiva bombe e proiettili, rompi gli scudi e colpisci i bonus prima che spariscano.</li>
+        <li>Scegli la modalità dal menu tenendo la mano aperta, o il grilletto, su un pulsante finché non si riempie.</li>
+      </ol>
+
+      <h2>Tre modalità di gioco</h2>
+      <ul>
+        <li><b>Ondate</b>: sopravvivi a ondate senza fine, con un nuovo tipo di fantasma in ciascuna delle prime dieci. Dopo ogni ondata un boss gigante emerge da un uovo in frantumi.</li>
+        <li><b>Infinity Nightmare</b>: azione continua con vite infinite, raggi infiniti e uccisioni con un solo colpo. Insegui il tuo record di uccisioni.</li>
+        <li><b>Boss Battle</b>: sfida uno dopo l'altro i boss che hai sbloccato.</li>
+      </ul>
+      <p>Supera la prima ondata per sbloccare Infinity Nightmare e Boss Battle.</p>
+
+      <h2>Dieci tipi di fantasma</h2>
+      <p>Gorgo, Vexa, Micro, Togu, Mirror, Golden, Puk, Miga, Plesk e Bold: ognuno ha il suo potere, dai colpi a ventaglio al risucchio di energia, fino a bombe, scudi e proiettili rimbalzanti. Sconfiggi un boss per sbloccare il suo fantasma, collezionali tutti e portane uno a <b>seguirti per casa</b>.</p>
+
+      <h2>Trofei</h2>
+      <p>Conquista <b>20 trofei</b>: ogni boss, le ondate, il numero di uccisioni, i record in Nightmare e altro. Puoi giocare offline: i trofei sono salvati sul visore e sincronizzati con il tuo account Meta quando torni online.</p>
+
+      <h2>Cosa serve</h2>
+      <ul>
+        <li>Un visore <b>Meta Quest 2</b>, <b>Quest Pro</b>, <b>Quest 3</b> o <b>Quest 3S</b>.</li>
+        <li>La stanza configurata nel visore (Configurazione dello spazio): il gioco legge la disposizione della stanza per far uscire i fantasmi da pareti e soffitto.</li>
+        <li>Spazio libero intorno: si gioca in piedi e le braccia si muovono molto. Controlla l'ambiente e stai lontano da mobili, persone e animali.</li>
+        <li>Nessun account nostro, niente pubblicità e nessun acquisto dentro il gioco.</li>
+      </ul>
+
+      <footer>
+        <p><a href="../ghost-house-privacy/?lang=it">Informativa sulla privacy</a> · <a href="mailto:oggieunaltrapp@gmail.com">oggieunaltrapp@gmail.com</a></p>
+      </footer>
+    </div>
+  </main>
+<script>
+const chooseLanguage = lang => {
+  document.documentElement.lang = lang;
+  document.querySelectorAll('.lang-it').forEach(el => { el.hidden = lang !== 'it'; });
+  document.querySelectorAll('.lang-en').forEach(el => { el.hidden = lang !== 'en'; });
+  document.querySelectorAll('[data-lang]').forEach(el => { el.classList.toggle('on', el.dataset.lang === lang); });
+};
+document.querySelectorAll('[data-lang]').forEach(el => el.addEventListener('click', () => chooseLanguage(el.dataset.lang)));
+const q = new URLSearchParams(location.search).get('lang');
+chooseLanguage(q === 'it' || q === 'en' ? q : (navigator.language || '').toLowerCase().startsWith('it') ? 'it' : 'en');
+</script>
+</body>
+</html>

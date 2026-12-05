@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ghost House – Privacy Policy</title>
+  <link rel="icon" href="../ghost-house/assets/icon-192.png">
+  <style>
+    :root { --bg: #07040d; --fg: #f1ecff; --accent: #7dff5a; --muted: #b9adce; }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; background: var(--bg); color: var(--fg);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.6; }
+    main { max-width: 760px; margin: 0 auto; padding: 24px 16px 64px; }
+    h1 { font-size: 30px; margin: 0 0 4px; line-height: 1.2; } h1 b { color: var(--accent); }
+    h2 { font-size: 19px; margin: 28px 0 6px; color: var(--accent); }
+    p, li { color: var(--muted); }
+    p b, li b { color: var(--fg); }
+    a { color: var(--accent); }
+    code { font-size: 0.9em; overflow-wrap: anywhere; }
+    .lang { display: flex; gap: 8px; margin: 0 0 24px; position: sticky; top: 0; padding: 12px 0; background: var(--bg); }
+    .lang button { font: inherit; padding: 6px 16px; border-radius: 999px; border: 1.5px solid var(--accent);
+      background: transparent; color: var(--fg); cursor: pointer; font-weight: 600; }
+    .lang button[aria-pressed="true"] { background: var(--accent); color: #07140a; }
+    .date { font-size: 14px; }
+    section[hidden] { display: none; }
+  </style>
+</head>
+<body>
+<main>
+  <div class="lang" role="group" aria-label="Language / Lingua">
+    <button id="b-en" type="button" aria-pressed="true">English</button>
+    <button id="b-it" type="button" aria-pressed="false">Italiano</button>
+  </div>
+
+  <section id="en" lang="en">
+    <h1><b>Ghost House</b> – Privacy Policy</h1>
+    <p class="date">Last updated: December 5, 2026</p>
+    <p>This Privacy Policy applies to <b>Ghost House</b>, a mixed reality game for Meta Quest headsets (package <code>com.ghosthouse.quest</code>),
+      published by its developer <b>oggieunaltropost</b> (<a href="https://github.com/oggieunaltropost">github.com/oggieunaltropost</a>), who manages this policy.
+      In short: <b>the developer does not collect, receive, sell or share any personal data about you.</b>
+      The game has no account of its own, no advertising, no in-app purchases, no analytics or crash-reporting service of its own and no servers of the developer.
+      It can be played fully offline.</p>
+
+    <h2>1. What the game saves</h2>
+    <p>Your settings (language, vibration, selected game mode and the optional test settings), your progress (unlocked and defeated ghosts),
+      your statistics for each game mode and your trophy progress are saved in the game’s private storage on your headset. The developer never receives them.
+      So that several Meta accounts on the same headset keep separate trophy progress, the trophies saved on the headset are linked locally to the identifier of the Meta account that was signed in.</p>
+    <p>The game turns off Android automatic cloud backup, so the game does not ask the system to copy its saved data anywhere.
+      Uninstalling the game or clearing its data deletes everything that is saved on the headset.
+      The trophies you have earned are also kept by Meta on your Meta account (see section 3) and are not deleted when you uninstall the game.</p>
+
+    <h2>2. Permissions and sensors</h2>
+    <ul>
+      <li><b>Hand tracking</b> (<code>com.oculus.permission.HAND_TRACKING</code>): lets you aim and fire the energy beams from your open palms and use the menus with your bare hands.
+        The position of your hands and fingers is used in real time to play and is never stored or sent anywhere by the game.</li>
+      <li><b>Controllers and headset position</b>: if you play with the controllers, button presses and positions are used in real time to play, and are not stored.</li>
+      <li><b>Room layout</b> (<code>com.oculus.permission.USE_SCENE</code> and the related spatial anchors permission): the game asks your permission to read the room layout that your headset already has from Space Setup (walls, floor, ceiling and furniture), so that ghosts can come out of the walls, hide and move around your space.
+        The layout is read on the headset while you play; the game does not save it to its own storage and does not send it anywhere. If you deny this permission, the game cannot place ghosts in your room.
+        You can change this permission at any time in the headset settings.</li>
+      <li><b>Passthrough</b> (<code>com.oculus.feature.PASSTHROUGH</code>): the game shows you your real surroundings behind the ghosts. The image is drawn directly by the headset system;
+        the game does not receive, record, save or send the camera images, and does not use the headset cameras to analyze you or your room.</li>
+      <li><b>Boundary visibility</b> (<code>com.oculus.permission.BOUNDARY_VISIBILITY</code>): while passthrough is shown, the game asks the system not to draw the Guardian boundary over your room. The system makes the final decision.</li>
+      <li><b>Internet</b> (<code>android.permission.INTERNET</code>): used only so that your trophies can be synchronized with your Meta account (section 3) and to open the links described in section 4. The game does not send any data to the developer or to any third party of its own choosing.</li>
+      <li><b>Eye tracking</b>: the technical permission is listed in the package because it is added by the VR runtime packaging, but the game does not use it: it does not ask you to grant it and never reads your gaze.</li>
+    </ul>
+    <p>The game does not use the microphone, your location, your contacts or your photos, and it does not record audio or video.</p>
+
+    <h2>3. Meta and the platform: trophies</h2>
+    <p>The game has 20 trophies on the Meta platform. To award them, the game uses the Meta Platform SDK to read which Meta account is signed in on the headset
+      and to read and update that account’s trophy progress, which is stored by Meta on your Meta account. Trophies earned offline are kept on the headset and sent to Meta automatically when you are online again.
+      The developer does not run any server for this and does not receive your account identifier or your progress through the game.</p>
+    <p>The Meta Quest system, your Meta account, the Meta Horizon Store and the SDKs the game relies on (such as hand tracking, passthrough, room data and trophies) are provided by Meta
+      and are covered by Meta’s own terms and privacy policy: <a href="https://www.meta.com/legal/privacy-policy/">meta.com/legal/privacy-policy</a>.
+      Meta’s software may collect usage and diagnostic data according to your headset privacy settings and Meta’s policy. The developer has no access to the data Meta processes about you.</p>
+
+    <h2>4. Links to the Meta store</h2>
+    <p>The “Rate this game” and “Get more games” buttons in the game open the corresponding pages on meta.com. The pages you open are operated by Meta and are covered by Meta’s privacy policy.</p>
+
+    <h2>5. Children</h2>
+    <p>The game does not ask for any personal information and does not knowingly collect data from anyone, including children.
+      Age ratings and parental controls are managed by Meta on the headset and in the store.</p>
+
+    <h2>6. Your rights</h2>
+    <p>Because the developer holds no personal data about you, there is nothing to access, correct or delete on our side.
+      You can erase everything the game stores on your headset by uninstalling it or clearing its data. Data kept by Meta (for example your trophies) can be managed through your Meta account and Meta’s privacy settings.
+      For any question about privacy you can write to
+      <a href="mailto:oggieunaltrapp@gmail.com">oggieunaltrapp@gmail.com</a>, free, from any country, and we will answer.</p>
+
+    <h2>7. Changes and contact</h2>
+    <p>If the game ever adds features that change how data is handled (for example online leaderboards or advertising), this policy will be updated before they are released,
+      and the date above will change.<br>
+      Contact: <a href="mailto:oggieunaltrapp@gmail.com">oggieunaltrapp@gmail.com</a></p>
+    <p><a href="../ghost-house/?lang=en">← Ghost House</a></p>
+  </section>
+
+  <section id="it" lang="it" hidden>
+    <h1><b>Ghost House</b> – Informativa sulla privacy</h1>
+    <p class="date">Ultimo aggiornamento: 5 dicembre 2026</p>
+    <p>Questa informativa riguarda <b>Ghost House</b>, un gioco in realtà mista per visori Meta Quest (pacchetto <code>com.ghosthouse.quest</code>),
+      pubblicato dal suo sviluppatore <b>oggieunaltropost</b> (<a href="https://github.com/oggieunaltropost">github.com/oggieunaltropost</a>), che gestisce questa informativa.
+      In breve: <b>lo sviluppatore non raccoglie, riceve, vende né condivide alcun dato personale su di te.</b>
+      Il gioco non ha un account proprio, non ha pubblicità, non ha acquisti interni, né servizi propri di analisi o di segnalazione degli errori, né server dello sviluppatore.
+      Si può giocare completamente offline.</p>
+
+    <h2>1. Cosa salva il gioco</h2>
+    <p>Le impostazioni (lingua, vibrazione, modalità di gioco scelta e le opzioni di prova), i progressi (fantasmi sbloccati e sconfitti),
+      le statistiche di ogni modalità e l’avanzamento dei trofei sono salvati nella memoria privata del gioco sul tuo visore. Lo sviluppatore non li riceve mai.
+      Perché più account Meta sullo stesso visore mantengano avanzamenti separati, i trofei salvati sul visore sono collegati localmente all’identificativo dell’account Meta che era connesso.</p>
+    <p>Il gioco disattiva il backup automatico sul cloud di Android, quindi non chiede al sistema di copiare altrove i suoi salvataggi.
+      Disinstallando il gioco o cancellandone i dati, tutto ciò che è salvato sul visore viene eliminato.
+      I trofei che hai ottenuto sono conservati anche da Meta nel tuo account Meta (vedi sezione 3) e non vengono cancellati quando disinstalli il gioco.</p>
+
+    <h2>2. Autorizzazioni e sensori</h2>
+    <ul>
+      <li><b>Tracciamento delle mani</b> (<code>com.oculus.permission.HAND_TRACKING</code>): permette di mirare e sparare i raggi di energia dai palmi aperti e di usare i menu a mani nude.
+        La posizione di mani e dita serve in tempo reale per giocare e non viene mai salvata né inviata altrove dal gioco.</li>
+      <li><b>Controller e posizione del visore</b>: se giochi con i controller, la pressione dei tasti e le posizioni servono in tempo reale per giocare e non vengono salvate.</li>
+      <li><b>Disposizione della stanza</b> (<code>com.oculus.permission.USE_SCENE</code> e la relativa autorizzazione sugli ancoraggi spaziali): il gioco ti chiede il permesso di leggere la disposizione della stanza che il visore ha già dalla Configurazione dello spazio (pareti, pavimento, soffitto e mobili), così i fantasmi possono uscire dalle pareti, nascondersi e muoversi nel tuo spazio.
+        La disposizione viene letta sul visore mentre giochi; il gioco non la salva nella propria memoria e non la invia da nessuna parte. Se neghi questa autorizzazione, il gioco non può collocare i fantasmi nella tua stanza.
+        Puoi modificare l’autorizzazione in qualsiasi momento dalle impostazioni del visore.</li>
+      <li><b>Passthrough</b> (<code>com.oculus.feature.PASSTHROUGH</code>): il gioco ti mostra l’ambiente reale dietro ai fantasmi. L’immagine è disegnata direttamente dal sistema del visore;
+        il gioco non riceve, non registra, non salva e non invia le immagini delle fotocamere e non le usa per analizzare te o la tua stanza.</li>
+      <li><b>Visibilità del confine</b> (<code>com.oculus.permission.BOUNDARY_VISIBILITY</code>): mentre il passthrough è visibile, il gioco chiede al sistema di non disegnare il confine Guardian sopra la tua stanza. La decisione finale spetta al sistema.</li>
+      <li><b>Internet</b> (<code>android.permission.INTERNET</code>): serve solo per sincronizzare i trofei con il tuo account Meta (sezione 3) e per aprire i collegamenti descritti nella sezione 4. Il gioco non invia dati allo sviluppatore né a terzi scelti da lui.</li>
+      <li><b>Tracciamento degli occhi</b>: l’autorizzazione tecnica compare nel pacchetto perché è aggiunta dal sistema di pacchettizzazione per la realtà virtuale, ma il gioco non la usa: non ti chiede di concederla e non legge mai il tuo sguardo.</li>
+    </ul>
+    <p>Il gioco non usa il microfono, la tua posizione, i tuoi contatti né le tue foto, e non registra audio né video.</p>
+
+    <h2>3. Meta e la piattaforma: i trofei</h2>
+    <p>Il gioco ha 20 trofei sulla piattaforma Meta. Per assegnarli usa l’SDK Meta Platform per leggere quale account Meta è connesso sul visore
+      e per leggere e aggiornare l’avanzamento dei trofei di quell’account, che è conservato da Meta nel tuo account Meta. I trofei ottenuti offline restano sul visore e vengono inviati a Meta automaticamente quando torni online.
+      Lo sviluppatore non gestisce alcun server per questo e non riceve tramite il gioco il tuo identificativo né i tuoi progressi.</p>
+    <p>Il sistema Meta Quest, l’account Meta, il Meta Horizon Store e gli SDK su cui il gioco si appoggia (come tracciamento delle mani, passthrough, dati della stanza e trofei) sono forniti da Meta
+      e sono regolati dai termini e dall’informativa privacy di Meta: <a href="https://www.meta.com/legal/privacy-policy/">meta.com/legal/privacy-policy</a>.
+      Il software di Meta può raccogliere dati di utilizzo e diagnostici secondo le impostazioni di privacy del visore e l’informativa di Meta. Lo sviluppatore non ha accesso ai dati che Meta tratta su di te.</p>
+
+    <h2>4. Collegamenti allo store di Meta</h2>
+    <p>I pulsanti «Valuta questo gioco» e «Scarica altri giochi» nel gioco aprono le pagine corrispondenti su meta.com. Le pagine che apri sono gestite da Meta e sono regolate dall’informativa privacy di Meta.</p>
+
+    <h2>5. Minori</h2>
+    <p>Il gioco non chiede alcuna informazione personale e non raccoglie consapevolmente dati da nessuno, minori compresi.
+      Le classificazioni per età e i controlli parentali sono gestiti da Meta sul visore e nello store.</p>
+
+    <h2>6. I tuoi diritti</h2>
+    <p>Poiché lo sviluppatore non possiede dati personali su di te, non c’è nulla da consultare, correggere o cancellare da parte nostra.
+      Puoi cancellare tutto ciò che il gioco salva sul tuo visore disinstallandolo o cancellandone i dati. I dati conservati da Meta (ad esempio i trofei) si gestiscono dal tuo account Meta e dalle impostazioni di privacy di Meta.
+      Per qualsiasi domanda sulla privacy puoi scrivere a
+      <a href="mailto:oggieunaltrapp@gmail.com">oggieunaltrapp@gmail.com</a>, gratis, da qualsiasi paese: ti risponderemo.</p>
+
+    <h2>7. Modifiche e contatti</h2>
+    <p>Se in futuro il gioco aggiungerà funzioni che cambiano il trattamento dei dati (ad esempio classifiche online o pubblicità), questa informativa sarà aggiornata prima del rilascio
+      e la data qui sopra cambierà.<br>
+      Contatti: <a href="mailto:oggieunaltrapp@gmail.com">oggieunaltrapp@gmail.com</a></p>
+    <p><a href="../ghost-house/?lang=it">← Ghost House</a></p>
+  </section>
+</main>
+<script>
+const setLang = lang => {
+  document.documentElement.lang = lang;
+  document.getElementById('en').hidden = lang !== 'en';
+  document.getElementById('it').hidden = lang !== 'it';
+  document.getElementById('b-en').setAttribute('aria-pressed', String(lang === 'en'));
+  document.getElementById('b-it').setAttribute('aria-pressed', String(lang === 'it'));
+};
+document.getElementById('b-en').addEventListener('click', () => setLang('en'));
+document.getElementById('b-it').addEventListener('click', () => setLang('it'));
+const q = new URLSearchParams(location.search).get('lang');
+setLang(q === 'it' || q === 'en' ? q : (navigator.language || '').toLowerCase().startsWith('it') ? 'it' : 'en');
+</script>
+</body>
+</html>
